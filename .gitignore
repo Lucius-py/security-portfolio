@@ -1,0 +1,25 @@
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Scan output / loot (don't commit raw engagement artifacts)
+*.xml
+*.gnmap
+nmap-scans/
+loot/
+*.pcap
+
+# Credentials / sensitive
+*.txt.bak
+hashes/
+creds/
+
+# Editor junk
+.vscode/
+.idea/
